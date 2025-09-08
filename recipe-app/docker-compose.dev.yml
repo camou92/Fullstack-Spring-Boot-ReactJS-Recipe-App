@@ -1,0 +1,8 @@
+services:
+  front:
+    image: appf
+    container_name:  front_recipe
+    ports:
+      - "5173:80"
+    environment:
+      - API_URL=https://localhost:8443/api
