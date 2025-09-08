@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = 'https://localhost:8443/api';
+const API_URL = 'https://192.168.122.200:8443/api';
 
 const api = axios.create({
     baseURL: API_URL,
